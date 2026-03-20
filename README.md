@@ -1,9 +1,9 @@
-# Atividade da aula 3 de Java
+# Atividade da aula 4 de Java
 Nome: Riquelme Santos da Mata  
 Turma: CCPH2
 
-## Documentação da atividade realizada na aula 3
-A atividade é uma continuação da atividade 2, onde precisamos implementar encapsulamento utilizando métodos padronizados (get e set).  
+## Documentação da atividade realizada na aula 4
+A atividade é uma continuação da atividade 2 e 3, onde precisamos implementar encapsulamento utilizando métodos padronizados (get e set).  
 
 ### Arquivo model
 O código model é um modelo da classe Cachorro, com três atributos: nome, idade e peso. A seguir, 
